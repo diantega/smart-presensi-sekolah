@@ -4,7 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Absen Smart v2.0 — Mode Supabase</title>
-  <link rel="stylesheet" href="assets/style.css">
+  <!-- Sesuaikan path dengan nama file asli -->
+  <link rel="stylesheet" href="style_2.css">
+  <style>
+    /* Pengaman agar elemen .hidden tidak pernah bertumpuk sebelum CSS selesai dimuat */
+    .hidden { display: none !important; }
+  </style>
   <script>
     (function(){
       try {
@@ -16,7 +21,7 @@
   </script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
-  <script src="assets/qrcode-offline.js"></script>
+  <script src="qrcode-offline_2.js"></script>
   <script src="config.js"></script>
 </head>
 <body>
